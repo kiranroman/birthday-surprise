@@ -1,0 +1,293 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#fff0f5">
+  <title>A Little Birthday Surprise</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <script src="config.js" defer></script>
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <div class="ambient ambient-one"></div><div class="ambient ambient-two"></div>
+  <div id="cursor" aria-hidden="true">♡</div>
+  <div id="sparkle-layer" aria-hidden="true"></div>
+  <div id="confetti-layer" aria-hidden="true"></div>
+
+  <header class="topbar">
+    <div class="brand">a little surprise <span>✦</span></div>
+    <div class="page-indicator" id="pageIndicator">01 <i></i> 09</div>
+  </header>
+
+  <main>
+    <section class="page active" id="page1">
+      <div class="hero-card">
+        <p class="eyebrow">A special day is waiting</p>
+        <div class="envelope-wrap" id="envelope">
+          <div class="envelope-back"></div><div class="letter-peek">For you, with love ♡</div>
+          <div class="envelope-flap"></div><div class="envelope-front"></div>
+          <div class="envelope-seal">♡</div>
+        </div>
+        <h1>There's something<br><em>for you bby.</em></h1>
+        <p class="subtext">A little journey made with love, just for you.</p>
+        <button class="primary-btn" id="openEnvelope">Open your surprise <span>↗</span></button>
+      </div>
+    </section>
+
+  <section class="page" id="page2">
+  <div class="content-card invite-card">
+    <p class="eyebrow">A Little Surprise For My Favourite Person ❤️</p>
+
+    <h1>Today, the world celebrates <em>You!</em></h1>
+
+    <div class="big-heart">♥</div>
+
+    <p class="lead">
+      If I could make one wish today, it would be to see your beautiful smile,
+      hold your hands, and give you the tightest hug ever.
+      You deserve all the happiness in this world, my love.
+      I may not be beside you right now, but my heart is always with you.
+      I miss you more than words can ever explain. 🥺❤️
+    </p>
+
+    <p class="script-note">
+      Until I meet you soon, let this little surprise remind you how deeply you're loved... 💗
+    </p>
+
+    <button class="primary-btn" data-next>
+      A Surprise For You <span>→</span>
+    </button>
+  </div>
+</section>
+
+    <section class="page" id="page3">
+      <div class="content-card lights-card">
+        <p class="eyebrow">A little bit of magic</p>
+        <h1>Let's light up<br><em>your world.</em></h1>
+        <div class="string-lights" aria-hidden="true"><span></span><span></span><span></span><span></span><span></span><span></span><span></span></div>
+        <p class="subtext">Every little light is a wish for your happiness.</p>
+        <button class="primary-btn" id="lightsButton">Turn on the lights ✨</button>
+        <button class="text-btn hidden" id="lightsNext">Continue →</button>
+      </div>
+    </section>
+
+    <section class="page" id="page4">
+  <div class="content-card celebration-card">
+    <p class="eyebrow">A Little Secret From My Heart 💌</p>
+
+    <h1>There's something<br><em>I want you to know...</em></h1>
+
+    <div class="celebration-art" aria-hidden="true">
+      <span>💗</span>
+      <span>✦</span>
+      <span>♡</span>
+      <span>✧</span>
+      <span>💗</span>
+    </div>
+
+    <p class="lead">
+      If I had a thousand chances to choose someone,
+      I would still choose you in every single lifetime.
+      You're not just someone I fell in love with;
+      you're someone I never want to lose.
+      Even though I can't be beside you today,
+      a huge part of my heart is always with you.
+      I wish I could skip all the distance and hug you right now. 🥺❤️
+    </p>
+
+    <p class="script-note">
+      Close your eyes, imagine my hug, and feel all the love I'm sending you... 🫂😘
+    </p>
+
+    <button class="primary-btn" data-next>
+      Open My Heart <span>→</span>
+    </button>
+  </div>
+</section>
+
+    <section class="page" id="page5">
+      <div class="content-card cake-card">
+        <p class="eyebrow">The sweetest moment</p>
+        <h1>A cake just<br><em>for you.</em></h1>
+        <p class="subtext">Take a breath, make a wish, and blow out the candles.</p>
+        <div class="cake-scene">
+          <div class="candles" id="candles">
+            <div class="candle"><span class="flame"></span></div>
+            <div class="candle"><span class="flame"></span></div>
+            <div class="candle"><span class="flame"></span></div>
+          </div>
+          <div class="cake-top"></div><div class="cake-body"><div class="icing"></div><div class="cake-dots">•　•　•　•　•</div></div>
+          <div class="cake-plate"></div>
+        </div>
+        <p id="cakeMessage" class="status-message">Tap the button and blow the candles ♡</p>
+        <button class="primary-btn" id="blowCandles">Blow the candles ✨</button>
+        <button class="primary-btn hidden" id="cutCake">Cut the cake 🎂</button>
+        <button class="text-btn hidden" id="cakeNext">Continue →</button>
+      </div>
+    </section>
+
+  <section class="page" id="page6">
+  <div class="content-card wish-card">
+
+    <p class="eyebrow">A Promise From My Heart ❤️</p>
+
+    <h1>In every tomorrow,<br><em>I choose you!</em></h1>
+
+    <div class="wish-orbit">
+      <span>♡</span>
+      <span>✦</span>
+      <span>♡</span>
+    </div>
+
+    <p class="lead">
+      I don't know what the future holds for us, but I know one thing:
+      I want to keep making beautiful memories with you.
+      I want to be there for your happiest moments,
+      hold you through your difficult days,
+      celebrate every little achievement,
+      and remind you every day how special you are to me.
+      I miss you more than words can explain,
+      and I can't wait for the day I finally get to see you,
+      hold you close, and never let that hug end. 🥺❤️
+    </p>
+
+    <p class="script-note">
+      Until we meet again, remember that someone is loving you endlessly... ♾️💗
+    </p>
+
+    <button class="primary-btn" data-next>
+      Our Beautiful Memories <span>→</span>
+    </button>
+
+  </div>
+</section>
+
+    <section class="page" id="page7">
+      <div class="memory-shell">
+        <p class="eyebrow">Little moments, big memories</p>
+        <h1>Our memories <em>♡</em></h1>
+        <p class="subtext">Every picture holds a story worth remembering.</p>
+        <div class="gallery-block">
+          <div class="gallery-frame" id="galleryOne">
+            <button class="gallery-arrow prev" data-gallery="1" data-dir="-1" aria-label="Previous photo">‹</button>
+            <img class="gallery-image" id="photo1" src="" alt="Memory photo one">
+            <button class="gallery-arrow next" data-gallery="1" data-dir="1" aria-label="Next photo">›</button>
+          </div>
+          <div class="gallery-caption"><span id="caption1">A moment to remember</span><span id="counter1">01 / 01</span></div>
+        </div>
+        <div class="gallery-block second-gallery">
+          <div class="gallery-frame" id="galleryTwo">
+            <button class="gallery-arrow prev" data-gallery="2" data-dir="-1" aria-label="Previous photo">‹</button>
+            <img class="gallery-image" id="photo2" src="" alt="Memory photo two">
+            <button class="gallery-arrow next" data-gallery="2" data-dir="1" aria-label="Next photo">›</button>
+          </div>
+          <div class="gallery-caption"><span id="caption2">Another lovely memory</span><span id="counter2">01 / 01</span></div>
+        </div>
+        <button class="primary-btn" data-next>One last thing <span>→</span></button>
+      </div>
+    </section>
+
+   <section class="page" id="page8">
+  <div class="letter-card">
+
+    <p class="eyebrow">Words I Can't Always Say ❤️</p>
+
+    <h1>My Dearest <em>Love,</em></h1>
+
+    <div class="letter-paper">
+
+      <p>My Baby, ❤️🥹</p>
+
+      <p>
+        Sometimes I wonder how one person can become so important
+        to another person's life. And then I think of you.
+        You have become a beautiful part of my world in ways
+        I never expected. You're not just someone I love;
+        you're someone whose happiness genuinely matters to me.
+      </p>
+
+      <p>
+        I love everything about you, even the little things you
+        probably don't notice about yourself. Your smile, your
+        laughter, your childish talks, your cute anger, your
+        silly behaviour, and even those moments when you annoy me.
+        Honestly, I wouldn't want to change any of those things.
+        They are all part of the girl I fell in love with. 🥺💕
+      </p>
+
+      <p>
+        I know I'm not a perfect person. Sometimes I might not
+        understand you, sometimes I may make mistakes, and
+        sometimes I may fail to express what's inside my heart.
+        But please never think that you are any less important
+        to me. I want to learn, understand, and become better
+        for the beautiful bond we share.
+      </p>
+
+      <p>
+        I don't just want to be part of your happy moments.
+        I want to be someone you can trust with your sadness,
+        your fears, your dreams, and your little secrets.
+        I want to celebrate your success as if it's mine,
+        encourage you when you doubt yourself, and remind you
+        how amazing you are whenever you forget. 🫂❤️
+      </p>
+
+      <p>
+        If life gives me thousands of beautiful moments,
+        I hope I get to share most of them with you.
+        I don't need a perfect love story.
+        I just want something real, where we laugh together,
+        grow together, understand each other, and keep choosing
+        each other even when things aren't easy. ♾️💗
+      </p>
+
+      <p>
+        And today, on your birthday, I want you to remember
+        one little thing: somewhere in this world, there is
+        a boy whose heart smiles because you exist.
+        That boy is so proud of you, so grateful for you,
+        and so incredibly lucky to call you his girl. 😭❤️
+      </p>
+
+      <p>
+        No matter how many birthdays come and go,
+        I hope I get to make you smile, make you feel special,
+        and remind you how precious you are to me.
+        You deserve a lifetime of love and happiness, my princess. 👑💖
+      </p>
+
+      <p class="letter-sign">
+        With all the love my heart can hold,<br>
+        <span>Yours, today, tomorrow & always... ❤️♾️</span>
+      </p>
+
+    </div>
+
+    <button class="primary-btn" data-next>
+      My Last Little Surprise 💝 <span>→</span>
+    </button>
+
+  </div>
+</section>
+
+    <section class="page" id="page9">
+      <div class="content-card final-card">
+        <p class="eyebrow">Until the next beautiful memory</p>
+        <div class="final-heart">♡</div>
+        <h1>Keep smiling,<br><em>keep shining.</em></h1>
+        <p class="lead">The world is a little brighter with you in it. Happy Birthday once again!</p>
+        <p class="script-note">This little surprise was made just for you.</p>
+        <button class="primary-btn" id="replayButton">Replay the surprise ↻</button>
+      </div>
+    </section>
+  </main>
+
+  <div class="side-decor" id="sideDecor" aria-hidden="true"></div>
+  <footer>made with <span>♥</span> and a little bit of magic</footer>
+</body>
+</html>
